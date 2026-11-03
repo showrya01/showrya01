@@ -12,9 +12,6 @@
 
 🛡️ eJPT Certified Penetration Tester | Top 1% TryHackMe | Offensive Security | Web Application Security | DevOps | DevSecOps | Python Automation
 
-🔭 &nbsp;I'm currently working on **ReconVorteX — An advanced reconnaissance framework for bug bounty and attack surface discovery.**  
-🌱 &nbsp;I'm currently learning **Web Security (PortSwigger Web Security Academy), DevSecOps, CI/CD Pipeline Security, Red Team Operations, and Bug Bounty Methodologies.**
-
 ### 🛠️ Tech Stack
 
 #### 💻 Languages & Core Tools
