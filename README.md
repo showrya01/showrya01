@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=820&height=44&lines=Red%20Team%20Enthusiast;DevOps%20%7C%20DevSecOps%20%7C%20Web%20Security;Learning.%20Exploiting.%20Reporting.%20Improving%20Security." alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=820&height=44&lines=Red%20Team%20Enthusiast;." alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
