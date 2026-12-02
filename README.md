@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Showrya01">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=f43f5e&fontSize=54&height=90&width=666&text=Hello!%20I'm%20Showrya" alt="Hello! I&#39;m Showrya" />
+    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=820&height=44&lines=Network%20Engineer;IT%20Support;Red%20Team%20Enthusiast;Offensive%20Security" alt="Typing headlines" />
   </a>
 </p>
 
@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-🛡️ eJPT Certified Penetration Tester | Offensive Security | Network Security | Network Engineer 
+🌐 Network Engineer | 🖥️ IT Support | 🛡️ eJPT Certified Penetration Tester | Offensive Security | Network Security
 
 ### 🛠️ Tech Stack
 
